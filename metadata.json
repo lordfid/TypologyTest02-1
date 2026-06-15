@@ -1,0 +1,8 @@
+{
+  "name": "Tes Kepribadian Mendalam",
+  "description": "Tes kepribadian komprehensif mengukur tipe MBTI, Enneagram, Instinctive Stacking, Big Five, HEXACO, Temperament, dan 32+ aspek psikologis lainnya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
